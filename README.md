@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Cybersecurity+Enthusiast;AI+%26+LLM+Developer;Full-Stack+Developer;Building+VigilantX;Always+Learning+%26+Building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=700&lines=Cybersecurity+Enthusiast;AI+%26+LLM+Developer;Full-Stack+Developer;Building+VOXSHIELD;Always+Learning+%26+Building" alt="Typing SVG" />
 </p>
 
 I'm a Computer Science engineering student passionate about building practical solutions in **Cybersecurity, Artificial Intelligence, and Full-Stack Development**.
@@ -14,7 +14,7 @@ I enjoy turning ideas into working projects and exploring how technology can sol
 
 ## 🛡️ What I'm Working On
 
-* 🔐 **VigilantX** — Autonomous Cyber Defense & SIEM platform
+- 🎙️ **VOXSHIELD** — AI-powered voice noise cancellation
 * 🤖 AI-powered cybersecurity and threat detection
 * 🌐 Full-stack web applications
 * 🧪 Cybersecurity labs and practical security projects
@@ -22,7 +22,28 @@ I enjoy turning ideas into working projects and exploring how technology can sol
 
 ---
 
+## 🚀 Projects & explorations
+
+- **VOXSHIELD** — AI-powered adaptive noise cancellation for voice, with offline and real-time MVPs and Raspberry Pi deployment exploration.
+- **Arthur** — A local-first, voice-enabled personal AI and cybersecurity assistant using Ollama, speech recognition and speech synthesis.
+- **SENTINELX** — An ARIX GROUPS initiative exploring rapid LiDAR mapping.
+- **ORBISIGHT** — R&D exploring smart glasses.
+- **VORTEX** — A student community initiative.
+- **Client Fleet Availability App** — An Android app for real-time fleet availability updates.
+- **VigilantX** — An earlier, archived AI-powered cyber-defence concept, retained below among my featured projects.
+
+## 🎓 Background & leadership
+
+I'm also known as KAIZEN. My motto is "EVOLVE BEYOND LIMITS". I study Computer Science and Engineering at Arifa Institute of Technology and hold a diploma in Electronics and Communication Engineering.
+
+I serve as Innovation Club President and built the CONNECTION quiz app. I won first prize at FESTRONIX 2025.
+
 ## 🛠️ Tech Stack
+
+I work with Python, TypeScript, JavaScript, Next.js, Tailwind CSS, Ollama, Faster Whisper, Silero VAD and Edge TTS, alongside WSL2 and Raspberry Pi.
+
+Current explorations include local coding agents, holographic interfaces and custom AI workflows.
+
 
 ### 💻 Programming Languages
 
@@ -73,7 +94,7 @@ I enjoy turning ideas into working projects and exploring how technology can sol
 <tr>
 <td width="50%">
 
-### 🛡️ VigilantX
+### 🛡️ VigilantX — archived concept
 **Autonomous Cyber Defense Framework**
 
 AI-assisted cybersecurity platform for threat monitoring, incident analysis, SIEM integration, and security response workflows.
