@@ -22,16 +22,6 @@ I enjoy turning ideas into working projects and exploring how technology can sol
 
 ---
 
-## 🚀 Projects & explorations
-
-- **VOXSHIELD** — AI-powered adaptive noise cancellation for voice, with offline and real-time MVPs and Raspberry Pi deployment exploration.
-- **Arthur** — A local-first, voice-enabled personal AI and cybersecurity assistant using Ollama, speech recognition and speech synthesis.
-- **SENTINELX** — An ARIX GROUPS initiative exploring rapid LiDAR mapping.
-- **ORBISIGHT** — R&D exploring smart glasses.
-- **VORTEX** — A student community initiative.
-- **Client Fleet Availability App** — An Android app for real-time fleet availability updates.
-- **VigilantX** — An earlier, archived AI-powered cyber-defence concept, retained below among my featured projects.
-
 ## 🎓 Background & leadership
 
 I'm also known as KAIZEN. My motto is "EVOLVE BEYOND LIMITS". I study Computer Science and Engineering at Arifa Institute of Technology and hold a diploma in Electronics and Communication Engineering.
@@ -91,6 +81,8 @@ Current explorations include local coding agents, holographic interfaces and cus
 ## 🚀 Featured Projects
 
 <table>
+<tr><td width="50%"><h3>🎙️ VOXSHIELD</h3><p><strong>AI-Powered Voice Noise Cancellation</strong></p><p>AI-powered adaptive noise cancellation for voice, with offline and real-time MVPs and Raspberry Pi deployment exploration.</p><p><strong>AI • Audio • Raspberry Pi</strong></p></td><td width="50%"><h3>🤖 Arthur</h3><p><strong>Local-First Personal Assistant</strong></p><p>A local-first, voice-enabled personal AI and cybersecurity assistant using Ollama, speech recognition and speech synthesis.</p><p><strong>AI • Cybersecurity • Voice</strong></p></td></tr>
+<tr><td width="50%"><h3>🗺️ SENTINELX</h3><p><strong>Rapid LiDAR Mapping</strong></p><p>A project exploring rapid LiDAR mapping.</p><p><strong>LiDAR • Mapping</strong></p></td><td width="50%"><h3>📱 Client Fleet Availability App</h3><p><strong>Real-Time Fleet Availability</strong></p><p>An Android app for real-time fleet availability updates.</p><p><strong>Android • Fleet • Real-Time</strong></p></td></tr>
 <tr>
 <td width="50%">
 
